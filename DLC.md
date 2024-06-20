@@ -1,3 +1,8 @@
+
+![image](https://github.com/RukiyaTossou/proof-of-concept/assets/114156045/6eab9fbd-6913-4ec0-94cb-43abddd48439)
+
+
+
 Wat kan ik nog verbeteren 
 
 Analyseren:
