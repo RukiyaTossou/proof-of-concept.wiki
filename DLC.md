@@ -3,7 +3,7 @@
 
 
 
-Wat kan ik nog verbeteren 
+## Wat kan ik nog verbeteren 
 
 Analyseren:
 * Project board;  gebruik ik wel soms maar wil het wat regelmatiger bijhouden.
