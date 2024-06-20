@@ -31,7 +31,8 @@ Integreren:
 Door een live url kan ik tussendoor checken of mijn website live ook werkt, hierdoor kan ik mijn code makkelijk aanpassen als het dan toch een beetje anders er uit ziet. 
 
 Testen:
-* Lighthouse test 
+* Lighthouse test
+* user-test 
 * Issues
 
 Ik wil ook iets meer op de toegankelijkheid letten,  vooral omdat de opdrachtgever daar zelf ook op gaat letten.
