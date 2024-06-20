@@ -10,3 +10,14 @@ In de sprint Proof of Concept ga je een opdrachtgever helpen met een data-driven
 - [ ] Je toont aan dat je in de integratiefase verschillende methoden en technieken hebt ingezet om je website live te zetten
 - [ ] Je toont aan dat je in de testfase verschillende methoden en technieken hebt ingezet om het ontwerp te testen en verbeteren
 - [ ] De code staat op Github en heeft een live url
+
+### Evidence descriptions 
+
+* Leg uit wat de gedragsindicatior betekent 
+* Leg uit wat je bewijslast is en wat je hebt gedaan
+* leg uit waarom dit goed bewijslast is 
+     * leg uit hoe het te maken heeft met de gedragsindicator 
+     * Verwijs naar de betreffende links en of files
+* Wat is mijn leervraag?
+
+
