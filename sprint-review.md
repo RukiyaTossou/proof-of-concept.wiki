@@ -1,8 +1,8 @@
 
 Donderdag 20 juni had ik de sprintreview met de opdrachtgever op school. 
 Iedereen heeft zijn werk gepresenteerd.  
-Dit is de feedback die ik van de opdrachtgever heb gekregen.
 Ik heb tijdens mijn presentatie uitgelegd hoe mijn website werkt. Ik heb laten zien dat mijn website ook werkt zonder JavaSCript en dat de knoppen van de carousel verdwijnen als JavaScript uit staat.  
+Dit is de feedback die ik van de opdrachtgever heb gekregen.
 
 **Feedback van opdrachtgever**
 
